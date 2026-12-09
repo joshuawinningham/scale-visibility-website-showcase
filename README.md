@@ -43,6 +43,7 @@ I own the practice and built the site solo: positioning and copy, design system,
 | SEO | `@astrojs/sitemap`, JSON-LD in the layout, per-page OG cards, `llms.txt`, `vercel.json` redirects |
 | Analytics | Google Analytics 4, deferred until after page load |
 | Hosting | Vercel, auto-deploy on push |
+| Testing and CI | Node's built-in test runner, GitHub Actions |
 
 ## Why it's built this way
 

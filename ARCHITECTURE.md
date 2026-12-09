@@ -1,4 +1,4 @@
-# Scale Visibility website — architecture notes
+# ScaleVisibility website — architecture notes
 
 These notes describe the real site as of September 2026. They are derived from the private codebase; nothing here is aspirational. The authenticated audit application (app.scalevisibility.com) is a separate Next.js codebase and is documented in [scale-visibility-app-showcase](https://github.com/joshuawinningham/scale-visibility-app-showcase).
 

@@ -1,4 +1,4 @@
-# Scale Visibility website — architecture notes
+# ScaleVisibility website — architecture notes
 
 These notes describe the real site as of September 2026. They are derived from the private codebase; nothing here is aspirational. The authenticated audit application (app.scalevisibility.com) is a separate Next.js codebase and is documented in [scale-visibility-app-showcase](https://github.com/joshuawinningham/scale-visibility-app-showcase).
 
@@ -82,6 +82,8 @@ Both serverless routes share the same pattern:
 - Request validation before any upstream call, and JSON error responses the island can render.
 
 The AI check reads the surface list and mention-detection rules from a shared types module so the island and the endpoint agree on the response shape.
+
+The AI check's query builder and source matching have unit tests (Node's built-in test runner): the buyer question uses the visitor's own service term, a national question carries no city, bad input is rejected before any upstream call, and a cited source counts only when its hostname really is the business's domain. Since December 2026 a GitHub Actions workflow runs those tests and a full site build on every pull request and every push to `main`. It uses no secrets; Vercel still builds and deploys on its own.
 
 ## 7. Search and social plumbing
 

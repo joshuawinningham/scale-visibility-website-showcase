@@ -1,4 +1,4 @@
-# Scale Visibility — marketing site and free AI-visibility tools
+# ScaleVisibility — marketing site and free AI-visibility tools
 
 **Live:** https://www.scalevisibility.com/
 **Built and operated by:** [Joshua Winningham](https://www.joshwinningham.com)
@@ -8,7 +8,7 @@
 
 ## What it is
 
-Scale Visibility is my web design and AI-visibility practice. This site is its public face: the service pages, a blog, the free AI visibility score's landing page, and six free tools that check how ready a website is for search engines and AI assistants. The paid audit application lives on a separate Next.js codebase; this site is a static Astro build with a few serverless endpoints behind the tools.
+ScaleVisibility is my web design and AI-visibility practice. This site is its public face: the service pages, a blog, the free AI visibility score's landing page, and six free tools that check how ready a website is for search engines and AI assistants. The paid audit application lives on a separate Next.js codebase; this site is a static Astro build with a few serverless endpoints behind the tools.
 
 Everything on the site is built around one idea: a business should be a clearly defined entity that Google, ChatGPT, Claude, Gemini and Perplexity can read, index and cite. The site practises what it sells, with Organization and WebSite schema on every page, an `llms.txt`, per-page Open Graph cards and a sitemap.
 
@@ -43,6 +43,7 @@ I own the practice and built the site solo: positioning and copy, design system,
 | SEO | `@astrojs/sitemap`, JSON-LD in the layout, per-page OG cards, `llms.txt`, `vercel.json` redirects |
 | Analytics | Google Analytics 4, deferred until after page load |
 | Hosting | Vercel, auto-deploy on push |
+| Testing and CI | Node's built-in test runner, GitHub Actions |
 
 ## Why it's built this way
 

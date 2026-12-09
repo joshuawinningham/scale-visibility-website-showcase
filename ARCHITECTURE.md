@@ -83,6 +83,8 @@ Both serverless routes share the same pattern:
 
 The AI check reads the surface list and mention-detection rules from a shared types module so the island and the endpoint agree on the response shape.
 
+The AI check's query builder and source matching have unit tests (Node's built-in test runner): the buyer question uses the visitor's own service term, a national question carries no city, bad input is rejected before any upstream call, and a cited source counts only when its hostname really is the business's domain. Since December 2026 a GitHub Actions workflow runs those tests and a full site build on every pull request and every push to `main`. It uses no secrets; Vercel still builds and deploys on its own.
+
 ## 7. Search and social plumbing
 
 - `@astrojs/sitemap` generates the sitemap; `robots.txt` points at it; `llms.txt` summarises the practice, services and every tool with absolute URLs.
